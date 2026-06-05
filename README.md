@@ -1,66 +1,35 @@
-## Foundry
+# ArcNFT - ERC721 - Arc Testnet
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+A full-featured ERC721 NFT smart contract deployed on Arc Testnet using Foundry and OpenZeppelin.
 
-Foundry consists of:
+## Contract Details
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+- **Network:** Arc Testnet
+- **Contract Address:** 0x52C457C9BC8C6f4d7B7Bb5adE4D7FEfA4aE5Cf76
+- **Deployer:** 0x54b4B44749a95070560509B6Ec0be501665CcF63
+- **Transaction Hash:** 0xb8e4d6d39e13217f25f3a96b90e5ac586266265a7ddfa3e01343803cfb3cd374
+- **Collection Name:** Arc NFT Collection
+- **Symbol:** ARCNFT
+- **Max Supply:** 100
 
-## Documentation
+## Features
 
-https://book.getfoundry.sh/
+- ERC721 standard with URI storage
+- Public mint with payment
+- Owner-only free mint
+- Toggle minting on/off
+- Configurable mint price
+- Revenue withdrawal
+- Built with Foundry, Solidity ^0.8.30 and OpenZeppelin v5
 
-## Usage
+## Getting Started
 
-### Build
-
-```shell
-$ forge build
+```bash
+forge install
+forge test
+forge build
 ```
 
-### Test
+## Explorer
 
-```shell
-$ forge test
-```
-
-### Format
-
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+[View on Arc Testnet Explorer](https://testnet.arcscan.app/address/0x52C457C9BC8C6f4d7B7Bb5adE4D7FEfA4aE5Cf76)
